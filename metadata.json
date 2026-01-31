@@ -1,0 +1,10 @@
+
+{
+  "name": "SafetyBuddy AI",
+  "description": "A real-time, AI-powered safety companion for students and women, featuring proactive risk detection, emergency alerts, and a voice-based AI guardian.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
